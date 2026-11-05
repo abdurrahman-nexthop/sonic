@@ -12,18 +12,13 @@
 
 buildPythonPackage rec {
   pname = "jinjanator_plugins";
-  version = "25.1.0";
+  version = "26.2.0";
   format = "pyproject";
 
   src = fetchPypi {
     inherit pname version;
-    sha256 = "46fdc53dc375bd6f460b2095f3073579a7a7a115487418156e9611ca5c8a96a8";
+    sha256 = "dbe3ef0f731e92d9e1649e30940fe33973fc3cd795bc6c27efbc64447e9ff221";
   };
-
-  postPatch = ''
-    substituteInPlace pyproject.toml \
-      --replace-fail 'hatchling<1.27' 'hatchling'
-  '';
 
   nativeBuildInputs = [
     hatchling

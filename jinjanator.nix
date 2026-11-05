@@ -10,22 +10,18 @@
   jinjanator-plugins,
   python-dotenv,
   pyyaml,
+  typing-extensions,
 }:
 
 buildPythonPackage rec {
   pname = "jinjanator";
-  version = "25.3.1";
+  version = "26.3.0";
   format = "pyproject";
 
   src = fetchPypi {
     inherit pname version;
-    sha256 = "cdf48a654748b79a6fea8789e520a97343b665bb74ca4179cead88ab4cd1c5a7";
+    sha256 = "1950d261195bfe12ac5edbbabc35a691baf820b35261eec0a9f496b31b99bc80";
   };
-
-  postPatch = ''
-    substituteInPlace pyproject.toml \
-      --replace-fail 'hatchling<1.27' 'hatchling'
-  '';
 
   nativeBuildInputs = [
     hatchling
@@ -39,6 +35,7 @@ buildPythonPackage rec {
     python-dotenv
     pyyaml
     jinjanator-plugins
+    typing-extensions
   ];
 
   meta = {
