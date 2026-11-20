@@ -56,6 +56,7 @@
             echo "SONIC build environment for ${system}"
             export SONIC_BUILD_JOBS=$NIX_BUILD_CORES
             export BUILD_SKIP_TEST=y
+            export ENVFS_RESOLVE_ALWAYS=1
           '';
         };
       }
