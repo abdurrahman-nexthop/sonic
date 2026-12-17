@@ -15,12 +15,12 @@
 
 buildPythonPackage rec {
   pname = "jinjanator";
-  version = "26.3.0";
+  version = "26.4.1";
   format = "pyproject";
 
   src = fetchPypi {
     inherit pname version;
-    sha256 = "1950d261195bfe12ac5edbbabc35a691baf820b35261eec0a9f496b31b99bc80";
+    sha256 = "1de403e575ab24d85fd3eafad39b06c26b67d085f12dfcddc9681d993c4d1a0d";
   };
 
   nativeBuildInputs = [
